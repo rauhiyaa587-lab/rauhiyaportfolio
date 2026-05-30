@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wasifu wa Rauhiya Khamis Ali — Portfolio ya kitaalamu">
+  <title>Rauhiya Khamis Ali | Wasifu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#home" class="nav__logo">R.K.A</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Fungua menyu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#home">Nyumbani</a></li>
+        <li><a href="#about">Kuhusu Mimi</a></li>
+        <li><a href="#skills">Ujuzi</a></li>
+        <li><a href="#experience">Uzoefu</a></li>
+        <li><a href="#projects">Miradi</a></li>
+        <li><a href="#contact">Wasiliana</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="hero__bg"></div>
+    <div class="hero__content">
+      <p class="hero__greeting">Habari, mimi ni</p>
+      <h1 class="hero__name">Rauhiya Khamis Ali</h1>
+      <p class="hero__title">Mtaalamu & Mwanafunzi wa Maendeleo</p>
+      <p class="hero__tagline">
+        Ninatengeneza suluhisho za ubunifu na za kitaalamu. 
+        Nina shauku ya kujifunza, kukua, na kuchangia maendeleo ya jamii.
+      </p>
+      <div class="hero__actions">
+        <a href="#contact" class="btn btn--primary">Wasiliana Nami</a>
+        <a href="#projects" class="btn btn--outline">Angalia Miradi</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Chini</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">Kuhusu Mimi</span>
+          <h2 class="section__title">Nani Mimi?</h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__image">
+            <div class="about__avatar">
+              <span>RKA</span>
+            </div>
+          </div>
+          <div class="about__text">
+            <p>
+              Mimi ni <strong>Rauhiya Khamis Ali</strong>, mtu mwenye shauku ya maendeleo 
+              ya kitaalamu na ya kibinafsi. Ninaamini katika kufanya kazi kwa bidii, 
+              uaminifu, na ubunifu katika kila jambo ninalofanya.
+            </p>
+            <p>
+              Lengo langu ni kutumia ujuzi wangu kusaidia wengine, kujenga miradi yenye 
+              maana, na kuendelea kujifunza teknolojia na ujuzi mpya kila siku.
+            </p>
+            <ul class="about__facts">
+              <li>
+                <span class="about__fact-icon">📍</span>
+                <div>
+                  <strong>Mahali</strong>
+                  <span>Tanzania</span>
+                </div>
+              </li>
+              <li>
+                <span class="about__fact-icon">🎓</span>
+                <div>
+                  <strong>Elimu</strong>
+                  <span>Chuo / Shule (badilisha hapa)</span>
+                </div>
+              </li>
+              <li>
+                <span class="about__fact-icon">💼</span>
+                <div>
+                  <strong>Taaluma</strong>
+                  <span>Badilisha taaluma yako hapa</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section__header section__header--center">
+          <span class="section__label">Ujuzi</span>
+          <h2 class="section__title">Ninachoweza Kufanya</h2>
+        </div>
+        <div class="skills__grid">
+          <div class="skill-card">
+            <div class="skill-card__icon">💻</div>
+            <h3>Tehnolojia</h3>
+            <p>Programu, tovuti, na zana za kidigitali</p>
+            <div class="skill-card__tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">📊</div>
+            <h3>Usimamizi</h3>
+            <p>Upangaji, uongozi, na usimamizi wa miradi</p>
+            <div class="skill-card__tags">
+              <span>Upangaji</span>
+              <span>Uongozi</span>
+              <span>Mawasiliano</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">✍️</div>
+            <h3>Uandishi</h3>
+            <p>Uandishi wa ripoti, nyaraka, na maudhui</p>
+            <div class="skill-card__tags">
+              <span>Kiswahili</span>
+              <span>Kiingereza</span>
+              <span>Utafiti</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card__icon">🤝</div>
+            <h3>Ubunifu wa Jamii</h3>
+            <p>Kushirikiana na kufanya kazi na timu</p>
+            <div class="skill-card__tags">
+              <span>Timu</span>
+              <span>Shirikisho</span>
+              <span>Maendeleo</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">Uzoefu</span>
+          <h2 class="section__title">Safari Yangu</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content">
+              <span class="timeline__date">2024 — Sasa</span>
+              <h3>Jina la Kazi / Shirika</h3>
+              <p>Eleza kazi yako, majukumu, na mafanikio hapa. Badilisha maelezo haya kulingana na uzoefu wako halisi.</p>
+            </div>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content">
+              <span class="timeline__date">2022 — 2024</span>
+              <h3>Elimu / Mafunzo</h3>
+              <p>Eleza elimu yako, kozi uliyosoma, au mafunzo uliyopata. Ongeza alama au mafanikio muhimu.</p>
+            </div>
+          </div>
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content">
+              <span class="timeline__date">Awali</span>
+              <h3>Mwanzo wa Safari</h3>
+              <p>Eleza mwanzo wa safari yako ya kitaalamu au elimu. Unaweza kuongeza shule ya msingi, shauku zako, n.k.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section__header section__header--center">
+          <span class="section__label">Miradi</span>
+          <h2 class="section__title">Kazi Zangu</h2>
+        </div>
+        <div class="projects__grid">
+          <article class="project-card">
+            <div class="project-card__image project-card__image--1"></div>
+            <div class="project-card__body">
+              <h3>Mfano wa Mradi 1</h3>
+              <p>Eleza mradi wako hapa — lengo, teknolojia uliyotumia, na matokeo yaliyopatikana.</p>
+              <div class="project-card__tags">
+                <span>Web</span>
+                <span>Design</span>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__image project-card__image--2"></div>
+            <div class="project-card__body">
+              <h3>Mfano wa Mradi 2</h3>
+              <p>Ongeza maelezo ya mradi wako wa pili. Unaweza kuongeza kiungo cha kuona mradi.</p>
+              <div class="project-card__tags">
+                <span>App</span>
+                <span>Mobile</span>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__image project-card__image--3"></div>
+            <div class="project-card__body">
+              <h3>Mfano wa Mradi 3</h3>
+              <p>Ongeza mradi wa tatu au badilisha sehemu hii na miradi yako halisi.</p>
+              <div class="project-card__tags">
+                <span>Research</span>
+                <span>Report</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact__wrapper">
+          <div class="contact__info">
+            <span class="section__label">Wasiliana</span>
+            <h2 class="section__title">Tuwasiliane</h2>
+            <p>
+              Una mradi, fursa, au swali? Ningependa kusikia kutoka kwako. 
+              Tuma ujumbe au wasiliana nami kupitia njia zifuatazo.
+            </p>
+            <ul class="contact__methods">
+              <li>
+                <span>📧</span>
+                <a href="mailto:rauhiya@example.com">rauhiya@example.com</a>
+              </li>
+              <li>
+                <span>📱</span>
+                <a href="tel:+255000000000">+255 XXX XXX XXX</a>
+              </li>
+              <li>
+                <span>📍</span>
+                <span>Tanzania</span>
+              </li>
+            </ul>
+          </div>
+          <form class="contact__form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Jina Lako</label>
+              <input type="text" id="name" name="name" required placeholder="Andika jina lako">
+            </div>
+            <div class="form-group">
+              <label for="email">Barua Pepe</label>
+              <input type="email" id="email" name="email" required placeholder="email@example.com">
+            </div>
+            <div class="form-group">
+              <label for="message">Ujumbe</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Andika ujumbe wako hapa..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Tuma Ujumbe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; 2026 <strong>Rauhiya Khamis Ali</strong>. Haki zote zimehifadhiwa.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="GitHub">gh</a>
+        <a href="#" aria-label="Twitter">𝕏</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
